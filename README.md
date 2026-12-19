@@ -2,6 +2,19 @@
 
 AI-powered conversational English tutor built with NestJS, TypeScript, and Node.js. The goal is to practice spoken English with speech recognition, intelligent feedback, voice synthesis, and interactive voice device integration.
 
+## Technology stack
+
+| Technology | Version |
+| --- | --- |
+| Node.js | 26.15.1 (LTS, Lithium) |
+| NestJS framework packages | 12.7.2 |
+| Nest CLI | 12.0.15 |
+| Nest schematics | 12.0.17 |
+| Nest config | 12.1.1 |
+| TypeScript | 5.x |
+
+Framework and tooling versions are pinned in `package.json`. Node.js is pinned in `.nvmrc`.
+
 ## Architecture
 
 A modular monolith with NestJS and the default Express adapter. The initial implementation provides a health endpoint; speech and AI integrations are planned, not yet implemented.
@@ -21,18 +34,22 @@ Planned modules: speech-to-text (STT), English coaching (LLM), text-to-speech (T
 
 ## Requirements
 
-- Node.js 22 (see `.nvmrc`)
-- npm
+- Node.js 26.15.1 (LTS)
+- npm compatible with Node.js 26
+
+Use a Node version manager such as nvm to install and select the version specified in `.nvmrc`.
 
 ## Getting started
 
 ```bash
+nvm install
+nvm use
 npm install
 cp .env.example .env
 npm run start:dev
 ```
 
-On Windows PowerShell, use `Copy-Item .env.example .env` instead of `cp`.
+On Windows PowerShell, use `Copy-Item .env.example .env` instead of `cp`. If you use nvm-windows, install and select Node.js 26.15.1 with its equivalent commands.
 
 The server listens on port 3000 by default. Set `PORT` in `.env` to change it.
 
