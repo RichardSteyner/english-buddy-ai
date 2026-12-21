@@ -1,0 +1,38 @@
+{
+  "name": "english-buddy-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI-powered conversational English tutor",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=26.15.1 <27"
+  },
+  "scripts": {
+    "build": "nest build",
+    "start": "nest start",
+    "start:dev": "nest start --watch",
+    "start:prod": "node dist/main.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:cov": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@nestjs/common": "12.7.2",
+    "@nestjs/config": "12.1.1",
+    "@nestjs/core": "12.7.2",
+    "@nestjs/platform-express": "12.7.2",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.1"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "12.0.15",
+    "@nestjs/schematics": "12.0.17",
+    "@nestjs/testing": "12.7.2",
+    "@types/node": "26.6.12",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3",
+    "vitest": "5.1.2",
+    "vite": "8.4.1",
+    "@vitest/coverage-v8": "5.1.2"
+  }
+}
